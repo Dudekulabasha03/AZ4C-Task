@@ -2,7 +2,12 @@
 
 ## Tools used
 - **Antigravity (Google DeepMind)** — used for initial brief/data-pack analysis, architecture planning, drafting modules inside `code/app/`, generating the 24 curated test cases and pytest suite, creating the architecture diagrams, and executing verification checks.
-- **Claude Code / Cursor / GitHub Copilot** — starter repository activity-recording hooks (`.az4c/`, `.claude/settings.json`, `.cursor/hooks.json`, `.github/hooks/az4c-activity.json`) were left completely unchanged at both the repository root and in `code/`.
+- **Claude Code** — used after the build was finished, to review the repository (re-running the test suite, comparing the starter files with the original download) and to edit this file. It did not write any of the code in `code/app/` or `code/tests/`.
+
+## AI activity recording (brief, section 6)
+- **The build was not recorded.** The recording settings in the starter repository cover Claude Code, Cursor and GitHub Copilot. They do not cover Antigravity, which I used for the build, so there is no AI activity log for that work.
+- The Claude Code review was not recorded either, because it was opened on the parent folder instead of this repository.
+- The recording files (`.az4c/`, `.claude/settings.json`, `.cursor/hooks.json`, `.github/hooks/az4c-activity.json`) are unchanged, both at the repository root and in `code/`.
 
 ## What AI tools helped with
 1. Auditing `docs/ap_policy.md`, `data/ap.sqlite` schema, all 8 signed vendor agreements, and 60 vendor covering emails to identify edge cases (multi-reason precedence, effective-date boundary `INV-28432`, normalized duplicate `INV-28126`, bank-change 30-day & ₹5L boundaries, and prompt-injection email `INV-20813`).
