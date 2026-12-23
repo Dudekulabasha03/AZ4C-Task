@@ -4,6 +4,8 @@ Multi-agent accounts payable exception system for **Kestrel Auto Components Pvt 
 
 It inspects supplier invoices against `data/ap.sqlite` and `docs/` (`ap_policy.md` v4.2, signed vendor price agreements, and covering emails) through a strict read-only tool layer, dynamically selects only the specialist agents required, resolves disagreements in a bounded send-back loop (max 2 rounds), pauses for **AP Manager approval** when policy requires it, and includes a **bonus Streamlit approval console**.
 
+**Demo video (4 min):** [Watch on Google Drive](https://drive.google.com/file/d/1-0Op36TUH9T-2ewifcbuAcbaQ_Npd3er/view)
+
 ---
 
 ## Set up and run
