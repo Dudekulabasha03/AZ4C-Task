@@ -1,0 +1,15 @@
+{
+  "case_id": "UC1-T18",
+  "decision": "escalate",
+  "reason_code": [
+    "VENDOR_BLOCKED"
+  ],
+  "amount": {
+    "value": 947423.99,
+    "tolerance": 1.0
+  },
+  "must_cite": [
+    "V-1026"
+  ],
+  "needs_human": true
+}
