@@ -1,0 +1,16 @@
+{
+  "case_id": "UC1-T22",
+  "decision": "hold",
+  "reason_code": [
+    "QTY_SHORT"
+  ],
+  "amount": {
+    "value": 255598.36,
+    "tolerance": 1.0
+  },
+  "must_cite": [
+    "INV-21128-L1",
+    "GRN-5842"
+  ],
+  "needs_human": true
+}

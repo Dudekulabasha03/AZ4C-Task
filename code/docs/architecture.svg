@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1120" height="560" fill="url(#bg)"/>
+
+  <!-- Header -->
+  <text x="36" y="42" font-size="22" font-weight="700" fill="#0f172a">UC1: Invoice Exception Desk — Multi-Agent Architecture</text>
+  <text x="36" y="64" font-size="13" fill="#475569">Kestrel Auto Components Pvt Ltd · LangGraph Orchestrator + 4 Specialists · Bounded Conflict Loop (max 2) · HITL Approval Gate</text>
+
+  <!-- Step 1: Input -->
+  <g filter="url(#shadow)">
+    <rect x="30" y="185" width="130" height="82" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+    <text x="95" y="216" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Invoice Event</text>
+    <text x="95" y="236" text-anchor="middle" font-size="11" fill="#475569">case JSON</text>
+    <text x="95" y="252" text-anchor="middle" font-size="11" font-family="monospace" fill="#2563eb">INV-XXXXX</text>
+  </g>
+
+  <!-- Step 2: Orchestrator -->
+  <g filter="url(#shadow)">
+    <rect x="195" y="168" width="170" height="116" rx="12" fill="#1e293b"/>
+    <text x="280" y="200" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Orchestrator Agent</text>
+    <text x="280" y="220" text-anchor="middle" font-size="11" fill="#cbd5e1">gemini-2.5-flash /</text>
+    <text x="280" y="235" text-anchor="middle" font-size="11" fill="#cbd5e1">gpt-oss-120b (Groq)</text>
+    <text x="280" y="260" text-anchor="middle" font-size="10.5" fill="#93c5fd">Dynamic Specialist Plan</text>
+    <text x="280" y="274" text-anchor="middle" font-size="10" fill="#94a3b8">(skips unneeded agents)</text>
+  </g>
+
+  <!-- Parallel Wave Box -->
+  <rect x="400" y="92" width="240" height="275" rx="12" fill="#ffffff" fill-opacity="0.7" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="520" y="114" text-anchor="middle" font-size="11" font-weight="700" fill="#4f46e5">PARALLEL SPECIALIST WAVE</text>
+
+  <!-- Specialist 1 -->
+  <g filter="url(#shadow)">
+    <rect x="418" y="128" width="204" height="66" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="520" y="152" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">1. vendor_fraud_agent</text>
+    <text x="520" y="169" text-anchor="middle" font-size="10.5" fill="#475569">Blocked · Bank 30d/&gt;₹5L · Duplicate</text>
+    <text x="520" y="184" text-anchor="middle" font-size="9.5" fill="#64748b">gemini-2.5-flash-lite</text>
+  </g>
+
+  <!-- Specialist 2 -->
+  <g filter="url(#shadow)">
+    <rect x="418" y="206" width="204" height="66" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="520" y="230" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">2. three_way_match_agent</text>
+    <text x="520" y="247" text-anchor="middle" font-size="10.5" fill="#475569">PO · GRN · Qty · Price ±2% · GST</text>
+    <text x="520" y="262" text-anchor="middle" font-size="9.5" fill="#64748b">Deterministic audit tool</text>
+  </g>
+
+  <!-- Specialist 3 (Conditional) -->
+  <g filter="url(#shadow)">
+    <rect x="418" y="284" width="204" height="68" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" stroke-dasharray="5,3"/>
+    <text x="520" y="307" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">3. agreements_comms_agent</text>
+    <text x="520" y="324" text-anchor="middle" font-size="10" fill="#78350f">Only if agreement/email exists</text>
+    <text x="520" y="340" text-anchor="middle" font-size="9.5" fill="#92400e">Untrusted framing + injection scan</text>
+  </g>
+
+  <!-- Conflict Detector / Send-Back Loop -->
+  <g filter="url(#shadow)">
+    <rect x="678" y="138" width="144" height="72" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <text x="750" y="164" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">Conflict Check</text>
+    <text x="750" y="182" text-anchor="middle" font-size="10" fill="#78350f">Price variance vs</text>
+    <text x="750" y="196" text-anchor="middle" font-size="10" fill="#78350f">signed agreement</text>
+  </g>
+  <path d="M 750 138 L 750 82 L 520 82 L 520 124" fill="none" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arrow-orange)" opacity="0"/>
+  <path d="M 750 210 C 750 245, 650 250, 625 245" fill="none" stroke="#d97706" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arrow-orange)"/>
+  <text x="692" y="256" text-anchor="middle" font-size="10" font-weight="600" fill="#b45309">send-back (max 2)</text>
+
+  <!-- Arbiter Judge -->
+  <g filter="url(#shadow)">
+    <rect x="678" y="274" width="144" height="86" rx="10" fill="#1e293b"/>
+    <text x="750" y="302" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Arbiter Judge</text>
+    <text x="750" y="320" text-anchor="middle" font-size="10" fill="#cbd5e1">AP-POL 7.1 precedence</text>
+    <text x="750" y="334" text-anchor="middle" font-size="10" fill="#cbd5e1">AP-POL 8.1/8.2 gate</text>
+    <text x="750" y="350" text-anchor="middle" font-size="9.5" fill="#93c5fd">Schema + Safeguard</text>
+  </g>
+
+  <!-- Specialist 4 (Conditional Hold Email) -->
+  <g filter="url(#shadow)">
+    <rect x="862" y="130" width="222" height="68" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" stroke-dasharray="5,3"/>
+    <text x="973" y="154" text-anchor="middle" font-size="12" font-weight="700" fill="#065f46">4. vendor_comms_agent</text>
+    <text x="973" y="171" text-anchor="middle" font-size="10" fill="#047857">ONLY if decision == 'hold'</text>
+    <text x="973" y="186" text-anchor="middle" font-size="9.5" fill="#065f46">Drafts vendor hold email (AP-POL 9.1)</text>
+  </g>
+
+  <!-- HITL Approval Gate -->
+  <g filter="url(#shadow)">
+    <rect x="862" y="232" width="222" height="106" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+    <text x="973" y="259" text-anchor="middle" font-size="12.5" font-weight="700" fill="#5b21b6">HITL Approval Gate</text>
+    <text x="973" y="278" text-anchor="middle" font-size="10.5" fill="#475569">Pause on hold / escalate / &gt;₹5L</text>
+    <text x="973" y="294" text-anchor="middle" font-size="10" fill="#64748b">SQLite checkpoint (state.sqlite)</text>
+    <text x="973" y="311" text-anchor="middle" font-size="10" fill="#5b21b6">CLI approve | Streamlit UI</text>
+    <text x="973" y="327" text-anchor="middle" font-size="9.5" fill="#dc2626">reject = write nothing</text>
+  </g>
+
+  <!-- Bottom Layer: Data, Tools, Traces, Mock ERP -->
+  <g filter="url(#shadow)">
+    <rect x="30" y="425" width="335" height="96" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+    <text x="197" y="449" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Read-Only Data Layer (via DATA_DIR)</text>
+    <text x="197" y="470" text-anchor="middle" font-size="10.5" fill="#334155">data/ap.sqlite (URI mode=ro, 9 tables)</text>
+    <text x="197" y="488" text-anchor="middle" font-size="10.5" fill="#334155">docs/ap_policy.md · vendor_agreements/ · vendor_emails/</text>
+    <text x="197" y="506" text-anchor="middle" font-size="10" fill="#64748b">12 typed tools · zero raw DB access for LLMs</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="398" y="425" width="242" height="96" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+    <text x="519" y="449" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Observability &amp; Resilience</text>
+    <text x="519" y="470" text-anchor="middle" font-size="10.5" fill="#334155">code/out/traces/&lt;trace_id&gt;.jsonl</text>
+    <text x="519" y="488" text-anchor="middle" font-size="10.5" fill="#334155">Every LLM + tool call, tokens, latency</text>
+    <text x="519" y="506" text-anchor="middle" font-size="10" fill="#64748b">429 backoff · provider failover · JSON retry</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="676" y="425" width="408" height="96" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+    <text x="880" y="449" text-anchor="middle" font-size="12" font-weight="700" fill="#065f46">mock_system/ (written ONLY after approval)</text>
+    <text x="880" y="472" text-anchor="middle" font-size="10.5" font-family="monospace" fill="#047857">mock_system/erp_payment_status.jsonl</text>
+    <text x="880" y="492" text-anchor="middle" font-size="10.5" font-family="monospace" fill="#047857">mock_system/outbox/&lt;invoice_id&gt;.md  (hold only)</text>
+    <text x="880" y="510" text-anchor="middle" font-size="10" fill="#065f46">Escalations remain internal — never emailed to vendor</text>
+  </g>
+
+  <!-- Main Arrows -->
+  <line x1="160" y1="226" x2="191" y2="226" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="365" y1="226" x2="397" y2="226" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 640 174 L 674 174" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="750" y1="210" x2="750" y2="270" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 822 302 L 845 302 L 845 164 L 858 164" fill="none" stroke="#059669" stroke-width="1.8" marker-end="url(#arrow-green)"/>
+  <line x1="973" y1="198" x2="973" y2="228" stroke="#059669" stroke-width="1.8" marker-end="url(#arrow-green)"/>
+  <line x1="822" y1="322" x2="858" y2="305" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="973" y1="338" x2="973" y2="420" stroke="#059669" stroke-width="2" marker-end="url(#arrow-green)"/>
+  <line x1="520" y1="367" x2="520" y2="420" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <line x1="280" y1="284" x2="280" y2="420" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "case_id": "UC1-T08",
+  "decision": "hold",
+  "reason_code": [
+    "PRICE_VARIANCE"
+  ],
+  "amount": {
+    "value": 88548.38,
+    "tolerance": 1.0
+  },
+  "must_cite": [
+    "INV-24058-L1"
+  ],
+  "needs_human": true
+}
